@@ -1,0 +1,3 @@
+Coloque aqui as fotos dos itens em .jpg com o mesmo nome do id do item no script.js.
+Exemplo: camaleao.jpg, rei-da-noite.jpg, negroni.jpg
+Tamanho recomendado: 800x600 px, até 120 KB cada.
